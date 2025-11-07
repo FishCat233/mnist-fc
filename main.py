@@ -1,6 +1,6 @@
-from mynetwork import MyNetwork
-from myapp import MyApp
 import tkinter as tk
+
+from myapp import MyApp
 
 if __name__ == '__main__':
     root = tk.Tk()

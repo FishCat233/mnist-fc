@@ -1,10 +1,11 @@
-import io
 import tkinter as tk
-import numpy as np
+import tkinter as tk
+
 import win32gui
+from PIL import ImageGrab
 
 from mynetwork import MyNetwork
-from PIL import Image, ImageGrab
+
 
 class MyApp:
     def __init__(self, root):

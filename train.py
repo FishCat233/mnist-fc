@@ -1,7 +1,4 @@
-import numpy as np
 import matplotlib.pyplot as plt
-from matplotlib.lines import lineStyles
-from torchgen.executorch.api.et_cpp import return_names
 
 from libs.functions import *
 from libs.layer import Affine, SoftmaxWithLoss, ReLU

@@ -1,11 +1,7 @@
-from copyreg import pickle
-
 import numpy as np
-from sympy import numer
+from PIL import Image
 
 from mynetwork import MyNetwork
-from PIL import Image, ImageOps
-import sys
 
 network = MyNetwork()
 network.load_params("nova.pkl")
